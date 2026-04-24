@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>RiskLens Audit Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body { font-family: Arial; background:#f4f4f4; padding:20px;}
+.card { background:white; padding:15px; margin:10px 0; border-radius:10px;}
+.grid { display:grid; grid-template-columns: repeat(4,1fr); gap:10px;}
+h2 { margin-bottom:10px;}
+</style>
+</head>
+
+<body>
+
+<h1>RiskLens Audit Dashboard</h1>
+
+<div class="grid">
+<div class="card"><h3>Risk Mitigation</h3><p>87% (Target ≥85%)</p></div>
+<div class="card"><h3>Control Effectiveness</h3><p>91% (Target ≥90%)</p></div>
+<div class="card"><h3>Response Time</h3><p>36 hrs (Target ≤48)</p></div>
+<div class="card"><h3>Compliance Rate</h3><p>98% (Target 100%)</p></div>
+</div>
+
+<div class="card">
+<h2>ERMS Evaluation</h2>
+<ul>
+<li>Internal audits conducted</li>
+<li>Risk registers reviewed</li>
+<li>Controls tested</li>
+<li>Incident responses evaluated</li>
+<li>Compliance reviews completed</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Critical Success Factors</h2>
+<ul>
+<li>Leadership commitment</li>
+<li>Clear governance</li>
+<li>Strategy alignment</li>
+<li>Communication</li>
+<li>Continuous monitoring</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>ERM Maturity Level</h2>
+<p><b>Defined (Level 3)</b> – Processes formalised and integrated</p>
+</div>
+
+<div class="card">
+<h2>SDG 17 Alignment</h2>
+<p>Supports partnerships through transparency, collaboration, and shared risk management practices.</p>
+</div>
+
+<div class="card">
+<h2>Risk Incident Trend</h2>
+<canvas id="chart"></canvas>
+</div>
+
+<script>
+new Chart(document.getElementById("chart"), {
+type: "bar",
+data: {
+labels: ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+datasets: [{
+label: "Incidents",
+data: [5,3,6,2,4,1,0]
+}]
+}
+});
+</script>
+
+</body>
+</html>
